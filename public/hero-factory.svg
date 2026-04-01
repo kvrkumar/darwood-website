@@ -1,0 +1,28 @@
+<svg width="1600" height="1100" viewBox="0 0 1600 1100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="1100" fill="#F6F2EB"/>
+  <rect x="72" y="78" width="1456" height="944" rx="46" fill="#FBF8F2"/>
+  <rect x="136" y="144" width="772" height="812" rx="34" fill="url(#heroWall)"/>
+  <rect x="988" y="144" width="476" height="318" rx="30" fill="#FFFFFF" stroke="#E9DFCF"/>
+  <rect x="1044" y="202" width="144" height="212" rx="16" fill="#B88B48"/>
+  <rect x="1214" y="202" width="186" height="98" rx="16" fill="#D7C4A8"/>
+  <rect x="1214" y="316" width="186" height="98" rx="16" fill="#6E5038"/>
+  <rect x="988" y="500" width="476" height="456" rx="30" fill="#FFFFFF" stroke="#E9DFCF"/>
+  <rect x="1040" y="560" width="372" height="36" rx="18" fill="#EEE4D5"/>
+  <rect x="1040" y="624" width="298" height="24" rx="12" fill="#D5C1A5"/>
+  <rect x="1040" y="672" width="340" height="24" rx="12" fill="#D5C1A5"/>
+  <rect x="1040" y="720" width="260" height="24" rx="12" fill="#D5C1A5"/>
+  <rect x="1040" y="786" width="188" height="96" rx="18" fill="#B88B48"/>
+  <rect x="1248" y="786" width="164" height="96" rx="18" fill="#F3ECE2"/>
+  <rect x="196" y="230" width="516" height="612" rx="24" fill="#E7D8C1"/>
+  <rect x="252" y="288" width="182" height="472" rx="18" fill="#6B4C34"/>
+  <rect x="466" y="288" width="182" height="220" rx="18" fill="#B78A39"/>
+  <rect x="466" y="540" width="182" height="220" rx="18" fill="#927257"/>
+  <circle cx="782" cy="268" r="74" fill="#F6EEE1"/>
+  <path d="M138 910C312 820 478 784 660 808C870 835 980 958 1186 958C1304 958 1416 914 1526 838V1022H138V910Z" fill="#E5D6BE"/>
+  <defs>
+    <linearGradient id="heroWall" x1="168" y1="132" x2="840" y2="918" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F3ECE2"/>
+      <stop offset="1" stop-color="#E7DAC6"/>
+    </linearGradient>
+  </defs>
+</svg>
